@@ -1,0 +1,6 @@
+*.docx
+*.tif
+*.tiff
+.DS_Store
+photo/
+assets/hero-lab.png
